@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+   background: url(https://images.unsplash.com/photo-1557683316-973673baf926?q=80&w=2029&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    
+    .card{
+        height: 300px;
+        width: 300px;
+       
+        transition: all ease 0.8s ;
+        color: aliceblue;
+        padding-top: 20px;
+       font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+       text-align: center;
+        
+        #circle{
+            height: 100px;
+            width: 100px;
+            background:linear-gradient(to right,#00ffd5,#0077ff) ;
+            border: 1px solid white;
+            border-radius: 50px;
+           margin-left: 100px;
+        }
+        #circle:hover{
+            background: url(https://images.unsplash.com/photo-1532012197267-da84d127e765?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8ZWR1Y2F0aW9ufGVufDB8fDB8fHww);
+            background-position: center;
+            background-size: contain;
+        }
+
+        #text{
+            margin-top: 10px;
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: 900;
+        }
+        #text2{
+            font-size: 15px;
+            margin-top: 10px;
+        }
+
+        #button button{
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            background-color: #0077ff;
+            border: none;
+            border-radius: 50px;
+            font-size: 15px;
+            height: 40px;
+            width: 80px;
+            color: white;
+            margin-top: 20px;
+            
+        }
+        #button button:hover{
+            background: linear-gradient(to right,#0077ff,#00ffd5);
+        }
+    }
+    .card:hover{
+        background:linear-gradient(to right,#00ffd5,#0077ff) ;
+        box-shadow: 0px 0px 10px #0077ff,
+        0px 0px 20px #0077ff,
+        0px 0px 30px #0077ff;
+        border-radius: 20px;
+        transform: translateY(-5%);
+    }
+}
